@@ -9,12 +9,12 @@ Perfil ya ajustado para la Creality CR-10 V2 con Klipper: velocidades, temperatu
 - Filamento: Por ahora PLA
 
 ## Contenido
-- `Creality_settings.zip`  perfil de impresora, filamento y proceso
+- `CrealityV2Profile.orca_printer`  perfil de impresora, filamento y proceso
 
 ## Cómo importarlo
 1. Abre OrcaSlicer.
 2. Ve a `File > Import > Import Configs...`
-3. Elige `Creality_settings.zip`.
+3. Elige `CrealityV2Profile.orca_printer`.
 4. Selecciona la impresora, el filamento y el proceso importados.
 
 ## Cómo usarlo
